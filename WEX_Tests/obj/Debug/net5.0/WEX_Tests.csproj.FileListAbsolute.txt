@@ -1,0 +1,5 @@
+C:\Users\whale\source\repos\WEX_Tests\obj\Debug\net5.0\WEX_Tests.csproj.AssemblyReference.cache
+C:\Users\whale\source\repos\WEX_Tests\obj\Debug\net5.0\WEX_Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\whale\source\repos\WEX_Tests\obj\Debug\net5.0\WEX_Tests.AssemblyInfoInputs.cache
+C:\Users\whale\source\repos\WEX_Tests\obj\Debug\net5.0\WEX_Tests.AssemblyInfo.cs
+C:\Users\whale\source\repos\WEX_Tests\obj\Debug\net5.0\WEX_Tests.csproj.CoreCompileInputs.cache
